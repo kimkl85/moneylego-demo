@@ -1,0 +1,6 @@
+import{j as t}from"./BaOn3QzP.js";import{r as l}from"./BJaAw6uX.js";import{c as d,B as m}from"./BSIgYU3r.js";/**
+ * @license lucide-react v0.462.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const p=d("Copy",[["rect",{width:"14",height:"14",x:"8",y:"8",rx:"2",ry:"2",key:"17jyea"}],["path",{d:"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2",key:"zix9uf"}]]);function k({to:n,url:e,expiresAt:a}){const[s,i]=l.useState(),o=e.replace(/([?&]t=)[^&]+/,"$1••••••"),c=a?new Date(a).toLocaleTimeString("ko-KR",{hour:"2-digit",minute:"2-digit"}):void 0,r=async()=>{try{await navigator.clipboard.writeText(e),i(!0)}catch{i(!1)}};return t.jsxs("div",{className:"mt-3 flex flex-wrap items-center gap-3 rounded-lg bg-surface-subtle p-3 text-caption","data-slot":"investor-link",children:[t.jsxs("div",{className:"min-w-0",children:[t.jsxs("p",{className:"text-ink-muted",children:[n," 고객에게 보낼 링크",c?` · ${c}까지, 한 번만 쓸 수 있음`:" · 한 번만 쓸 수 있음"]}),t.jsx("p",{className:"num truncate text-ink","data-slot":"masked-link",children:o})]}),t.jsxs(m,{size:"sm",variant:"outline",className:"ml-auto","data-action":"copy-link",onClick:()=>void r(),children:[t.jsx(p,{className:"mr-1.5 h-3.5 w-3.5","aria-hidden":!0}),s?"복사했습니다":s===!1?"복사하지 못했습니다":"링크 복사"]})]})}export{k as I};
