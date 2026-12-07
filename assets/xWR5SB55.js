@@ -1,0 +1,1 @@
+import{j as a}from"./3BkaYIvn.js";import{a as n}from"./DjHTwM7A.js";function i({children:e,className:o,label:t}){return a.jsx("pre",{"aria-label":t,tabIndex:0,className:n("overflow-x-auto whitespace-pre rounded-[10px] bg-ink p-[18px] font-mono text-caption leading-[1.65] text-line",o),children:e})}export{i as C};
