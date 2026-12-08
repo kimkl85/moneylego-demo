@@ -1,0 +1,1 @@
+import{j as t}from"./WEqgOzkW.js";import{a as e}from"./DWqNl3Rl.js";import"./hq98O1jy.js";const r="32px";function s(){return t.jsx("div",{role:"note","data-slot":"public-notice",className:"fixed inset-x-0 top-0 z-[60] flex h-8 items-center justify-center bg-ink px-3 text-center text-caption font-semibold text-white",children:e})}export{r as NOTICE_HEIGHT,s as PublicNotice};
