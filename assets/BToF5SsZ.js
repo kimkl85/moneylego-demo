@@ -1,0 +1,1 @@
+const e=["SPONSOR_ALLOCATOR","SPONSOR_OPS"],a=t=>t==null?"—":`$${Number(t).toLocaleString("en-US",{maximumFractionDigits:0})}`,n=t=>t?new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(t)):"—";export{e as E,n as d,a as u};
